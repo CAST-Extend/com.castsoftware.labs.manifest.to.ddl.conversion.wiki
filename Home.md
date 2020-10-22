@@ -17,17 +17,6 @@ Sample Input folder:
 
 ![SampleReport](https://github.com/CAST-Extend/com.castsoftware.labs.manifest.to.ddl.conversion/blob/main/Input_Folder_Desc.png)
 
-Sample Output folder:
-
-![SampleReport](https://github.com/CAST-Extend/com.castsoftware.labs.manifest.to.ddl.conversion/blob/main/Output_Folder_Desc.png)
-
-Sample Log folder desc:
-
-![SampleReport](https://github.com/CAST-Extend/com.castsoftware.labs.manifest.to.ddl.conversion/blob/main/Log_folder_Desc.png)
-
-Sample Command Prompt desc:
-
-![SampleReport](https://github.com/CAST-Extend/com.castsoftware.labs.manifest.to.ddl.conversion/blob/main/Command_prompt_desc.png)
 
 3. Update run.bat with the required folder names.
 6. Click on run.bat tool.
@@ -40,6 +29,19 @@ Sample Command Prompt desc:
 
 # What results can you expect?
 In the Output folder, for each application an SQL file is generated.
+
+Sample Output folder:
+
+![SampleReport](https://github.com/CAST-Extend/com.castsoftware.labs.manifest.to.ddl.conversion/blob/main/Output_Folder_Desc.png)
+
+Sample Log folder desc:
+
+![SampleReport](https://github.com/CAST-Extend/com.castsoftware.labs.manifest.to.ddl.conversion/blob/main/Log_folder_Desc.png)
+
+Sample Command Prompt display:
+
+![SampleReport](https://github.com/CAST-Extend/com.castsoftware.labs.manifest.to.ddl.conversion/blob/main/Command_prompt_desc.png)
+
 
 **Note:**
 This tool is NOT alternative for DDL to be requested from customer for actual application analysis.
