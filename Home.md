@@ -25,6 +25,10 @@ Sample Log folder desc:
 
 ![SampleReport](https://github.com/CAST-Extend/com.castsoftware.labs.manifest.to.ddl.conversion/blob/main/Log_folder_Desc.png)
 
+Sample Command Prompt desc:
+
+![SampleReport](https://github.com/CAST-Extend/com.castsoftware.labs.manifest.to.ddl.conversion/blob/main/Command_prompt_desc.png)
+
 3. Update run.bat with the required folder names.
 6. Click on run.bat tool.
 
