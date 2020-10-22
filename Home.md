@@ -13,7 +13,12 @@ Download from CAST Extend.
 1. Create a new folder in your local and Copy all the files of binaries folder from the extension folder. 
 2. Create Input, log and Output folders.
 
+Sample Input folder:
+
 ![SampleReport](https://github.com/CAST-Extend/com.castsoftware.labs.manifest.to.ddl.conversion/blob/main/Input_Folder_Desc.png)
+
+Sample Output folder:
+
 ![SampleReport](https://github.com/CAST-Extend/com.castsoftware.labs.manifest.to.ddl.conversion/blob/main/Output_Folder_Desc.png)
 
 
