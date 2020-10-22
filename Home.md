@@ -19,7 +19,7 @@ Download from CAST Extend.
 7. This tool has capability to run it for multiple applications and individual converted files will be available in the the output folder. 
 
 # What results can you expect?
-In the Output folder,  converted files will be created.
+In the Output folder, for each application an SQL file is generated.
 
 **Note:**
 This tool is NOT alternative for DDL to be requested from customer for actual application analysis.
